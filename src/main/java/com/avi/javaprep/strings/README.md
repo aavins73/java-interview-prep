@@ -1,36 +1,39 @@
-# Java Learning Repository
+# Java Strings
 
-This repository contains my Java learning journey for interview preparation including:
-
-- String programs
-- Array problems
-- Collections examples
-- Java 8 features
-- Regular expressions
-- Common interview programs
-- Pattern problems
-- Features After Java8
+This section contains common **Java String concepts and interview coding problems**.
 
 ## Topics Covered
 
-1. Strings
-2. Arrays
-3. Collections
-4. Java 8 Streams
-5. Regex
-6. Patterns
-7. Interview Coding Questions
-8. Latest Java Features
+- String immutability
+- String pool
+- Important String methods
+- StringBuilder vs StringBuffer
+- String comparisons (`==` vs `equals()`)
 
-Each folder contains:
-- Explanation (README)
-- Java code examples
+## Common Problems
 
-Progress Tracker
-- [] Strings
-- [] Arrays
-- [] Collections
-- [] Java 8
-- [] Regex
-- [] Pattern Problems
-- [] Features after Java8
+1. Reverse a string
+2. Check if a string is a palindrome
+3. Check if two strings are anagrams
+4. Count frequency of characters
+5. Remove duplicate characters
+6. Find the first non-repeating character
+7. Check string rotation
+8. Convert string to integer without built-in methods
+
+## Example
+
+Input:
+hello
+
+Output:
+olleh
+
+## Notes
+
+- Strings in Java are immutable.
+- Most string problems rely heavily on:
+  - `charAt()`
+  - `substring()`
+  - `split()`
+  - `toCharArray()`
